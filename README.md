@@ -1,6 +1,6 @@
 # Coach
 
-Coach is a Mac app that listens to a video interview and shows short cues on your screen to help you answer. You're one of a few people trying it before anyone else, so please tell me what goes wrong (see the end). It isn't made by Anthropic: it uses your own Claude account through Anthropic's Claude Code.
+Coach is a Mac app that listens to a video call, such as an interview or a work meeting, and shows short cues on your screen to help you answer. You're one of a few people trying it before anyone else, so please tell me what goes wrong (see the end). It isn't made by Anthropic: it uses your own Claude account through Anthropic's Claude Code.
 
 This repository holds only the app's downloads, under Releases; its source code isn't here. The download page is [sourcekek.github.io/coach](https://sourcekek.github.io/coach/).
 
@@ -54,17 +54,21 @@ names or results. If something useful is missing, write "<topic> isn't covered
 here; don't claim it." Keep it under 800 words, in Markdown, with these sections:
 the call (who, what it's for, when); about me; key facts and figures, with units;
 likely questions with my best one- or two-sentence answers; things not to say;
-how I want to sound; questions I want to ask.
+how I want to sound; questions I want to ask. If this is a meeting rather than
+an interview, make the first line "# MEETING: <title>".
 ```
 
 Read what it writes and fix anything wrong. Then, in Coach, open **Settings…**, then **Profiles**. Choose **New profile**, then **Edit**, replace the template with the text, and save (⌘S). Coach can also write the draft itself: **Start from your documents…** on the same tab.
 
-**Other kinds of calls.** Coach is tuned for interviews, but it can help in any call where you need details at hand, such as a project review or a client call:
-1. Make a prep for that meeting; the prompt above works.
-2. In **Settings…**, under **Advanced**, add this to both "Your extra instructions" boxes: *This is a work meeting, not a job interview. The other people are my colleagues.*
-3. Remove it again before an interview.
+## Meetings
 
-Results outside interviews vary for now; better meeting support is planned.
+Coach can also help in a work meeting, such as a project review or a client call, where you need the details at hand. In a meeting it gives a cue when someone asks you something, and also when a topic, figure or date from your notes comes up. It also points out anything said that conflicts with your notes.
+
+1. In **Settings…**, under **Profiles**, choose **Meeting** next to **New profile**. Type a name, then choose **Create profile**.
+2. Choose **Edit** and fill in the meeting template: the purpose, the people, key facts and figures, likely questions, and what not to say. Or paste what your AI wrote, keeping its first line, `# MEETING: …`.
+3. Before the meeting, choose **Use** on it. Coach sees the `# MEETING` line and answers as in a meeting. The overlay calls the other side **Others**.
+
+Meeting support is newer than the interview side, so please tell me how it does.
 
 ## In an interview
 
