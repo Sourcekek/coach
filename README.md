@@ -1,8 +1,8 @@
-# Interview Copilot
+# Coach
 
-Interview Copilot is a Mac app that listens to a video interview and shows short cues on your screen to help you answer. You're one of a few people trying it before anyone else, so please tell me what goes wrong (see the end). It isn't made by Anthropic: it uses your own Claude account through Anthropic's Claude Code.
+Coach is a Mac app that listens to a video interview and shows short cues on your screen to help you answer. You're one of a few people trying it before anyone else, so please tell me what goes wrong (see the end). It isn't made by Anthropic: it uses your own Claude account through Anthropic's Claude Code.
 
-This repository holds only the app's downloads, under Releases; its source code isn't here.
+This repository holds only the app's downloads, under Releases; its source code isn't here. The download page is [index.html](index.html).
 
 **Before you use it on a call.** Many interviews don't allow live AI help, and some places require everyone on a call to agree before it is transcribed. Use it only where that's allowed, or to practise. If you aren't sure, ask.
 
@@ -16,9 +16,9 @@ This repository holds only the app's downloads, under Releases; its source code 
 
 ## Install it
 
-1. Download **[Interview-Copilot.dmg](https://github.com/Sourcekek/interview-copilot-releases/releases/latest/download/Interview-Copilot.dmg)** (always the newest version), and open it.
-2. Drag **Interview Copilot** onto the **Applications** folder in that window.
-3. Open **Interview Copilot** from your Applications folder. The first time, macOS asks whether to open an app downloaded from the internet: choose **Open**.
+1. Download **[Coach.dmg](https://github.com/Sourcekek/coach/releases/latest/download/Coach.dmg)** (always the newest version), and open it.
+2. Drag **Coach** onto the **Applications** folder in that window.
+3. Open **Coach** from your Applications folder. The first time, macOS asks whether to open an app downloaded from the internet: choose **Open**.
 
 The app has no Dock icon. It lives in the menu bar at the top right of the screen; click its name to see its menu.
 
@@ -48,9 +48,9 @@ Then choose **Finish setup**.
 
 ## Updates and removing it
 
-- The app tells you when there's a newer version, and its menu has **Check for Updates…**. To update, quit the app from its menu, download the new Interview-Copilot.dmg, drag the app onto **Applications** and choose **Replace**. Your settings and profiles stay.
-- To remove it, quit it from its menu and drag it to the Trash. Its settings, profiles and call records stay in your Library folder (Application Support, then Interview Copilot) until you delete that folder too.
+- The app tells you when there's a newer version, and its menu has **Check for Updates…**. To update, quit the app from its menu, download the new Coach.dmg, drag the app onto **Applications** and choose **Replace**. Your settings and profiles stay.
+- To remove it, quit it from its menu and drag it to the Trash. Its settings, profiles and call records stay in your Library folder (Application Support, then Coach) until you delete that folder too.
 
 ## Privacy
 
-Interview Copilot sends no analytics. Speech is turned into text on your Mac, and no audio leaves it or is kept. To write each answer, the recent conversation and your profile are sent to Claude at Anthropic, through your own Claude account. A written record of each call stays on your Mac, for 30 days unless you change that in Settings, under Privacy. The update check asks the download site for one small file and sends nothing else.
+Coach sends no analytics. Speech is turned into text on your Mac, and no audio leaves it or is kept. To write each answer, the recent conversation and your profile are sent to Claude at Anthropic, through your own Claude account. A written record of each call stays on your Mac, for 30 days unless you change that in Settings, under Privacy. The update check asks the download site for one small file and sends nothing else.
