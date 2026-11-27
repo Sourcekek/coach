@@ -29,7 +29,7 @@ It opens by itself the first time. Go through its steps in order:
 1. **Speech model.** Choose **Download speech model** (2.3 GB, a few minutes). It stays on your Mac; speech is turned into text on your Mac.
 2. **Microphone and call sound.** macOS asks twice: once for the microphone, once for recording the sound your Mac plays. Choose **Allow** both times. (If you said no by mistake, the step has buttons that open the right place in System Settings.)
 3. **Answers.** Choose **Install Claude Code**, wait a minute, then choose **Sign in to Claude**. Your browser opens Anthropic's sign-in page: sign in with your Claude account, then come back. If the page shows a code instead, paste it into the box in the setup window. No Terminal is needed.
-4. **Your first profile.** Choose **Make one from your documents**, pick your résumé and the job posting, read the draft, fix anything wrong, and save it. This is what the copilot knows about you.
+4. **Your first profile.** Choose **Make one from your documents**, pick your résumé and the job posting, read the draft, fix anything wrong, and save it. This is what the copilot knows about you. (For a meeting, choose **a meeting** at the top and add the agenda and your notes instead.)
 5. **Practice interview.** It plays a short recorded question through your speakers. Watch for a cue to appear.
 
 Then choose **Finish setup**.
@@ -58,7 +58,7 @@ how I want to sound; questions I want to ask. If this is a meeting rather than
 an interview, make the first line "# MEETING: <title>".
 ```
 
-Read what it writes and fix anything wrong. Then, in Coach, open **Settings…**, then **Profiles**. Choose **New profile**, then **Edit**, replace the template with the text, and save (⌘S). Coach can also write the draft itself: **Start from your documents…** on the same tab.
+Read what it writes and fix anything wrong. Then, in Coach, open **Settings…**, then **Profiles**. Choose **New profile**, then **Edit**, replace the template with the text, and save (⌘S). Coach can also write the draft itself, for an interview or a meeting: **Start from your documents…** on the same tab.
 
 ## Meetings
 
@@ -67,6 +67,8 @@ Coach can also help in a work meeting, such as a project review or a client call
 1. In **Settings…**, under **Profiles**, choose **Meeting** next to **New profile**. Type a name, then choose **Create profile**.
 2. Choose **Edit** and fill in the meeting template: the purpose, the people, key facts and figures, likely questions, and what not to say. Or paste what your AI wrote, keeping its first line, `# MEETING: …`.
 3. Before the meeting, choose **Use** on it. Coach sees the `# MEETING` line and answers as in a meeting. The overlay calls the other side **Others**.
+
+**Or let Coach draft it.** Under **Profiles**, choose **Start from your documents…**, then **a meeting**. Add the agenda, notes or reports, and fill in what you know about the meeting. Read the draft and its **Could not confirm** list, fix anything wrong, then choose **Save and use it now**. Where two documents disagree, the draft keeps both versions and lists the conflict for you to check.
 
 Meeting support is newer than the interview side, so please tell me how it does.
 
