@@ -23,6 +23,39 @@
   .button { display: inline-block; margin: 10px 0 8px; padding: 13px 28px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
   small, .fine { color: var(--muted); font-size: 14px; }
   .fine { margin-top: 34px; }
+  /* "Buy me a coffee": the same Ko-fi page as "Support the project", made to stand out. Motion stops with Reduce Motion. */
+  .support { margin-top: 30px; }
+  .support p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .coffee { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 10px;
+    padding: 15px 30px 15px 22px; border-radius: 999px; color: #2a1606; font-weight: 700; font-size: 19px; letter-spacing: -0.01em;
+    text-decoration: none; background: linear-gradient(115deg, #ffe08a 0%, #ffb347 45%, #ff7a5c 100%); background-size: 130% 100%;
+    box-shadow: 0 8px 24px -8px rgba(255, 122, 61, .75), inset 0 1px 0 rgba(255, 255, 255, .6);
+    transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background-position .5s ease; }
+  .coffee::after { content: ""; position: absolute; inset: -2px; z-index: -1; pointer-events: none;
+    background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, .7) 50%, transparent 62%);
+    transform: translateX(-130%); animation: shine 4s ease-in-out 1s infinite; }
+  .coffee:hover { transform: translateY(-2px) scale(1.03); background-position: 100% 0;
+    box-shadow: 0 14px 30px -10px rgba(255, 110, 60, .85), inset 0 1px 0 rgba(255, 255, 255, .6); }
+  .coffee:active { transform: translateY(0) scale(.98); }
+  .coffee:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .cup { width: 32px; height: 32px; flex: none; overflow: visible; transform-origin: 50% 80%; }
+  .coffee:hover .cup { animation: tilt .7s ease-in-out; }
+  .cup .mug { fill: #fffaf2; stroke: #2a1606; stroke-width: 1.8; stroke-linejoin: round; }
+  .cup .handle, .cup .steam { fill: none; stroke: #2a1606; stroke-linecap: round; }
+  .cup .handle { stroke-width: 1.8; }
+  .cup .heart { fill: #ff4f5e; }
+  .cup .steam { stroke-width: 1.6; opacity: 0; animation: steam 2.7s ease-in-out infinite; }
+  .cup .s2 { animation-delay: .9s; }
+  .cup .s3 { animation-delay: 1.8s; }
+  @keyframes steam { 0% { opacity: 0; transform: translateY(2px); } 35% { opacity: .85; } 100% { opacity: 0; transform: translateY(-5px); } }
+  @keyframes shine { 0%, 72% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+  @keyframes tilt { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-10deg); } 65% { transform: rotate(7deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    .coffee, .coffee:hover, .coffee:active { transition: none; transform: none; }
+    .coffee::after { animation: none; display: none; }
+    .cup .steam { animation: none; opacity: .6; }
+    .coffee:hover .cup { animation: none; }
+  }
 </style>
 </head>
 <body>
@@ -35,6 +68,20 @@
   <small>Apple silicon (M1 or newer) · macOS 14.4 or later ·
     <a href="https://github.com/Sourcekek/coach#readme">How to install</a></small>
   <p class="fine">Use it only where it's allowed: many interviews don't allow live AI help, and some places require everyone on a call to agree before it is transcribed.</p>
+  <div class="support">
+    <p>Coach is free. If it helps you, you can chip in.</p>
+    <a class="coffee" href="https://ko-fi.com/charlesswilliams" rel="noopener">
+      <svg class="cup" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path class="steam s1" d="M11.5 10c-1.5-1.6 1.5-2.9 0-4.6"/>
+        <path class="steam s2" d="M15.5 10c-1.5-1.6 1.5-2.9 0-4.6"/>
+        <path class="steam s3" d="M19.5 10c-1.5-1.6 1.5-2.9 0-4.6"/>
+        <path class="handle" d="M24 15h1.6a3.2 3.2 0 0 1 0 6.4h-2"/>
+        <path class="mug" d="M6.5 12.5h17.5v7a6.5 6.5 0 0 1-6.5 6.5h-4.5a6.5 6.5 0 0 1-6.5-6.5z"/>
+        <path class="heart" d="M15.25 22.6l-2.5-2.4a1.5 1.5 0 0 1 2.5-1.6 1.5 1.5 0 0 1 2.5 1.6z"/>
+      </svg>
+      <span>Buy me a coffee</span>
+    </a>
+  </div>
   <p class="fine"><a href="https://ko-fi.com/charlesswilliams" rel="noopener">Support the project</a> · <a href="https://github.com/Sourcekek/coach/releases">All versions</a><br>
     An independent project, not made by Anthropic. No analytics.</p>
 </main>
