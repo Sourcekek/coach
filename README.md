@@ -4,6 +4,9 @@ Coach is a Mac app that listens to a video call, such as an interview or a work 
 
 This repository holds only the app's downloads, under Releases; its source code isn't here. The download page is [sourcekek.github.io/coach](https://sourcekek.github.io/coach/).
 
+<!-- README only (not in docs/TESTER_GUIDE.md): keep this button when the guide below is refreshed. Same Ko-fi page as the download page's button. -->
+<a href="https://ko-fi.com/charlesswilliams"><img src="coffee-button.svg" alt="Buy me a coffee" width="260" height="80"></a>
+
 **Before you use it on a call.** Many interviews don't allow live AI help, and some places require everyone on a call to agree before it is transcribed. Use it only where that's allowed, or to practise. If you aren't sure, ask.
 
 ## What you need
